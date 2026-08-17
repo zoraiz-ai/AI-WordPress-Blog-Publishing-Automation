@@ -85,7 +85,7 @@ This automation can be used by:
 
 ## Workflow Screenshot
 
-![AI WordPress Blog Publishing Automation](Main n8n Workflow.jpg)
+![AI WordPress Blog Publishing Automation](Main-n8n-Workflow.jpg)
 
 ## Project Result
 
